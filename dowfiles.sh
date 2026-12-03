@@ -23,7 +23,7 @@ STOW_APPS=(
     "git|git|git|$HOME/.gitconfig"
     "niri|niri|niri|$HOME/.config/niri"
     "rofi|rofi|rofi|$HOME/.config/rofi"
-    "zed|zeditor|zed|$HOME/.config/zed"
+    "zed|zed|zed|$HOME/.config/zed"
 )
 
 pkg_installed() { pacman -Qi "$1" &>/dev/null; }
@@ -150,25 +150,6 @@ hook_waybar() {
     fi
 }
 
-hook_wayland() {
-    pkg_installed wayland || return 0
-    label "wayland"
-
-    kv stow
-    if is_stowed "$HOME/.config/electron-flags.conf"; then
-        okf "OK"
-    else
-        do_stow wayland && okf "stowed" || kof "KO"
-    fi
-
-    kv profile
-    if is_stowed "$HOME/.profile"; then
-        ok "OK"
-    else
-        do_stow profile && ok "stowed" || ko "KO"
-    fi
-}
-
 hook_zsh() {
     pkg_installed zsh || return 0
     label "zsh"
@@ -212,7 +193,6 @@ run_all_hooks() {
     hook_hyprland
     hook_ly
     hook_waybar
-    hook_wayland
     hook_zsh
 }
 
@@ -246,6 +226,7 @@ check_packages() {
         [[ -f "$file" ]] || continue
         cat=$(basename "$file" .txt)
         [[ "$IS_WSL" == true && "$cat" != "base" ]] && continue
+        [[ "$cat" == laptop ]] && ! compgen -G "/sys/class/power_supply/BAT*" >/dev/null && continue
 
         pkgs=()
         while IFS= read -r pkg; do pkgs+=("$pkg"); done < <(read_pkgs "$file")

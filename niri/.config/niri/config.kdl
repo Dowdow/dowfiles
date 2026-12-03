@@ -1,7 +1,7 @@
 // https://niri-wm.github.io/niri/Configuration:-Introduction
 prefer-no-csd
 screenshot-path "~/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
-spawn-sh-at-startup "swaybg -i ~/.config/niri/wallpaper.png -m fill"
+spawn-sh-at-startup "swaybg -i ~/.config/niri/colored-waves.png -m fill"
 
 hotkey-overlay {
     skip-at-startup
@@ -45,8 +45,9 @@ input {
     }
 
     touchpad {
-        tap
-        natural-scroll
+        off // For dualshock 4
+        // tap
+        // natural-scroll
     }
 }
 

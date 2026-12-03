@@ -2,8 +2,6 @@
 
 export PATH="$HOME/.local/bin:$PATH"
 
-fpath=(~/.config/zsh/functions $fpath)
-
 # Aliases
 source ~/.config/zsh/aliases.zsh
 
@@ -44,15 +42,10 @@ zstyle ':completion:*' menu select
 zstyle ':completion:*' file-list all
 zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
 zstyle ':vcs_info:git:*' formats '%b '
-zstyle ':completion:*:*:docker:*' option-stacking yes
-zstyle ':completion:*:*:docker-*:*' option-stacking yes
 
 # Prompt
 setopt PROMPT_SUBST
 PROMPT='%F{blue}%~%f %F{red}${vcs_info_msg_0_}%f$ '
-
-# Npm completions
-source ~/.config/zsh/plugins/zsh-better-npm-completion/zsh-better-npm-completion.plugin.zsh
 
 # Autosuggestions
 [ -f /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh ] && \

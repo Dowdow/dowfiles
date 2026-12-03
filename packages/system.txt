@@ -5,6 +5,7 @@ grim
 ly
 nwg-look
 pipewire
+playerctl
 qt5-wayland
 qt6-wayland
 rofi

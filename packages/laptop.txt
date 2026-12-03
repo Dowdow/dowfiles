@@ -1,1 +1,3 @@
+blueman
+bluez
 networkmanager

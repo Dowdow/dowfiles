@@ -8,7 +8,7 @@ This repo contains all my dot files
 
 ```bash
 # Install dependencies
-sudo pacman -Sy --needed git
+sudo pacman -S --needed git
 
 # Clone the repo with submodules in your home directory
 git clone --recurse-submodules https://github.com/Dowdow/dowfiles.git
@@ -17,6 +17,13 @@ git submodule update --init
 
 # Use the script to install WSL or native
 ./dowfiles/dowfiles.sh
+```
+
+### AUR helper
+
+```bash
+sudo pacman -S --needed base-devel
+git clone https://aur.archlinux.org/paru-bin.git && cd paru-bin && makepkg -si
 ```
 
 ### Stow
@@ -34,15 +41,15 @@ The custom config can be added in `zsh/.config/zsh/custom` and will be ignored b
 
 #### Nvidia
 
-Documentation: [Arch Nvidia](https://wiki.archlinux.org/title/NVIDIA) and [Hyprland Nvidia](https://wiki.hyprland.org/Nvidia/).
+Documentation: [Arch Nvidia](https://wiki.archlinux.org/title/NVIDIA) and [Hyprland Nvidia](https://wiki.hypr.land/Nvidia/).
 
 ```bash
-sudo pacman -Sy --needed linux-headers nvidia-dkms libva-nvidia-driver
+sudo pacman -S --needed linux-headers nvidia-open-dkms libva-nvidia-driver
 ```
 
 #### Bluetooth
 ```bash
-sudo pacman -Sy --needed blueman bluez
+sudo pacman -S --needed blueman bluez
 sudo systemctl enable bluetooth.service blueman-mechanism.service
 ```
 
@@ -52,7 +59,7 @@ Use `nwg-look` or `GTK Settings` with rofi to set prefer dark mode and set `JetB
 
 ### Splash screen
 
-Add `quiet splash` at the end of the `/etc/kernet/cmdline` file.
+Add `quiet splash` at the end of the `/etc/kernel/cmdline` file.
 
 Copy splash file to `/efi/loader/splash.bmp` or `/boot/loader/splash.bmp`.
 

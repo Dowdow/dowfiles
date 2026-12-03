@@ -13,6 +13,6 @@ case "$chosen" in
     *Reboot) systemctl reboot ;;
     *Suspend) systemctl suspend ;;
     *Lock) hyprlock ;;
-    *Logout) hyprctl dispatch exit ;;
+    *Logout) if [ -n "$NIRI_SOCKET" ]; then niri msg action quit --skip-confirmation; else hyprctl dispatch exit; fi ;;
     *) exit 1 ;;
 esac
