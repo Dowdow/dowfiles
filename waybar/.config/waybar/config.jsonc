@@ -90,9 +90,9 @@
     "format-icons": ["", "", "", "", ""],
   },
   "custom/nvidia": {
-    "format": " {}",
+    "format": "<span size='125%'>󰢮</span>  {}",
     "interval": 2,
-    "exec": "nvidia-smi --query-gpu=utilization.gpu,temperature.gpu --format=csv,nounits,noheader | awk -F', ' '{printf \"%-4s %.0f°C\", $1\"%\", $2}'",
+    "exec": "nvidia-smi --query-gpu=utilization.gpu,temperature.gpu --format=csv,nounits,noheader | awk -F', ' '{printf \"%s %.0f°C\", $1\"%\", $2}'",
     "align": 0,
     "exec-if": "command -v nvidia-smi >/dev/null 2>&1",
   },
