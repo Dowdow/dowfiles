@@ -3,6 +3,7 @@
 * {
     font-family: "Noto Color Emoji Regular", "JetBrainsMono Nerd Font";
     font-size: 14px;
+    font-weight: 600;
 }
 
 #waybar {
@@ -10,33 +11,38 @@
     color: @text;
 }
 
+.modules-left {
+    margin-left: 5px;
+}
+
 .modules-left .module {
-    margin: 5px;
+    margin: 5px 1px 0 0;
     padding: 0 10px;
-    background-color: @base;
+    background-color: @mantle;
     border-radius: 0.5rem;
     border: 1px solid @surface0;
     transition: none;
 }
 
 .modules-center {
-    margin: 5px;
-    background-color: @base;
+    margin: 5px 5px 0;
+    background-color: @mantle;
     border-radius: 0.5rem;
     border: 1px solid @surface0;
     transition: none;
 }
 
 .modules-right {
-    margin: 5px;
-    background-color: @base;
-    border-radius: 0.5rem;
-    border: 1px solid @surface0;
-    transition: none;
+    margin-right: 5px;
 }
 
 .modules-right .module {
-    padding: 10px;
+    margin: 5px 0 0 1px;
+    padding: 6px 10px;
+    background-color: @mantle;
+    border-radius: 0.5rem;
+    border: 1px solid @surface0;
+    transition: none;
 }
 
 #custom-launcher {
@@ -44,7 +50,7 @@
 }
 
 #custom-pacman {
-    color: @peach;
+    color: @yellow;
 }
 
 #custom-spotify {
@@ -55,16 +61,16 @@
 }
 
 #tray {
-    margin: 5px;
+    margin: 5px 1px 0 0;
     padding: 0 10px;
-    background-color: @base;
+    background-color: @mantle;
     border-radius: 0.5rem;
     border: 1px solid @surface0;
     transition: none;
 }
 #tray menu {
     font-size: 16px;
-    background-color: @surface0;
+    background-color: @base;
     color: @text;
 }
 
@@ -72,8 +78,9 @@
     transition: none;
 }
 #workspaces button {
-    padding: 0 5px;
-    margin: 6px;
+    padding: 0 8px;
+    min-width: 0;
+    margin: 4px;
 }
 #workspaces button.active {
     background-color: @lavender;
@@ -82,19 +89,23 @@
 }
 
 #cpu {
-    color: @red;
+    min-width: 56px;
+    color: @mauve;
 }
 
 #memory {
-    color: @peach;
+    min-width: 46px;
+    color: @lavender;
 }
 
 #temperature {
-    color: @teal;
+    min-width: 48px;
+    color: @blue;
 }
 
 #custom-nvidia {
-    color: @green;
+    min-width: 96px;
+    color: @sapphire;
 }
 
 #network {
@@ -102,17 +113,19 @@
 }
 
 #bluetooth {
-    color: @sapphire;
+    color: @teal;
 }
 
 #battery {
-    color: #97bbf7;
+    min-width: 58px;
+    color: @green;
 }
 
 #wireplumber {
-    color: @blue;
+    min-width: 48px;
+    color: @yellow;
 }
 
 #clock {
-    color: @text;
+    color: @flamingo;
 }

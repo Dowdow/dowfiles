@@ -23,6 +23,7 @@ STOW_APPS=(
     "git|git|git|$HOME/.gitconfig"
     "niri|niri|niri|$HOME/.config/niri"
     "rofi|rofi|rofi|$HOME/.config/rofi"
+    "swayidle|swayidle|swayidle|$HOME/.config/swayidle"
     "zed|zed|zed|$HOME/.config/zed"
 )
 

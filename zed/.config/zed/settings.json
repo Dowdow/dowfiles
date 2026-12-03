@@ -38,6 +38,16 @@
     "dark": "Catppuccin Mocha"
   },
   "soft_wrap": "editor_width",
+  "theme_overrides": {
+    "Catppuccin Mocha": {
+      "editor.background": "#181825",
+      "editor.gutter.background": "#181825",
+      "toolbar.background": "#181825",
+      "tab.active_background": "#181825",
+      "terminal.background": "#181825",
+      "terminal.ansi.background": "#181825"
+    }
+  },
   "theme": {
     "mode": "dark",
     "light": "Catppuccin Mocha",

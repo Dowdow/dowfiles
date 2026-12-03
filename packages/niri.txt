@@ -1,3 +1,5 @@
+hyprlock
 niri
 swaybg
+swayidle
 xwayland-satellite

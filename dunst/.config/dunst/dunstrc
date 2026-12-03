@@ -12,15 +12,15 @@ separator_color= frame
 highlight = "#45475a"
 
 [urgency_low]
-background = "#313244"
+background = "#1e1e2e"
 foreground = "#cdd6f4"
 
 [urgency_normal]
-background = "#313244"
+background = "#1e1e2e"
 foreground = "#cdd6f4"
 
 [urgency_critical]
-background = "#313244"
+background = "#1e1e2e"
 foreground = "#cdd6f4"
 frame_color = "#f38ba8"
 
