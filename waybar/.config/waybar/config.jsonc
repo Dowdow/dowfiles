@@ -6,6 +6,7 @@
     "custom/launcher",
     "hyprland/language",
     "niri/language",
+    "custom/arctis",
     "tray",
     "custom/pacman",
     "custom/spotify",
@@ -29,9 +30,8 @@
   },
   "custom/pacman": {
     "format": "  {}",
-    "interval": 60,
-    "exec": "checkupdates | wc -l",
-    "exec-if": "[ $(checkupdates | wc -l) -gt 0 ]",
+    "interval": 1800,
+    "exec": "n=$(checkupdates | wc -l); [ \"$n\" -gt 0 ] && echo \"$n\"",
   },
   "custom/spotify": {
     "format": "  {icon} {text}",
@@ -58,6 +58,14 @@
     "format": "  {}",
     "format-en": "EN",
     "format-fr": "FR",
+  },
+  "custom/arctis": {
+    "exec": "~/.config/waybar/arctis.sh",
+    "return-type": "json",
+    "interval": 10,
+    "tooltip": false,
+    // driver bug: after headset power cycle the dongle floods USB errors and stays "off"; reset it
+    "on-click": "usbreset 1038:12ad",
   },
   "tray": {
     "spacing": 10,

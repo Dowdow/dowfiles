@@ -60,6 +60,23 @@
     color: @text;
 }
 
+#custom-arctis.high {
+    color: @green;
+}
+#custom-arctis.mid {
+    color: @peach;
+}
+#custom-arctis.low {
+    color: @red;
+}
+#custom-arctis.off {
+    color: @overlay0;
+    padding-right: 14px;
+}
+#custom-arctis.off-charging {
+    color: @blue;
+}
+
 #tray {
     margin: 5px 1px 0 0;
     padding: 0 10px;
@@ -89,17 +106,14 @@
 }
 
 #cpu {
-    min-width: 56px;
     color: @mauve;
 }
 
 #memory {
-    min-width: 46px;
     color: @lavender;
 }
 
 #temperature {
-    min-width: 48px;
     color: @blue;
 }
 
@@ -116,12 +130,10 @@
 }
 
 #battery {
-    min-width: 58px;
     color: @green;
 }
 
 #wireplumber {
-    min-width: 48px;
     color: @yellow;
 }
 

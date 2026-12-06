@@ -1,0 +1,3 @@
+# Let the logged-in user run `usbreset 1038:12ad` (waybar custom/arctis on-click) without sudo.
+# Install: sudo cp 70-arctis.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger -s usb
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="1038", ATTR{idProduct}=="12ad", TAG+="uaccess"
